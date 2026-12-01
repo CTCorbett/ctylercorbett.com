@@ -1,3 +1,50 @@
 @import "reset.css";
 
-body { background: #000; color: #B28150; padding: 2rem; }
+.gloock-regular { font-family: "Gloock", serif; font-weight: 400; font-style: normal; }
+.m-plus-rounded-1c-light { font-family: "M PLUS Rounded 1c", sans-serif; font-weight: 300; font-style: normal; }
+.m-plus-rounded-1c-regular { font-family: "M PLUS Rounded 1c", sans-serif; font-weight: 400; font-style: normal; }
+.m-plus-rounded-1c-bold { font-family: "M PLUS Rounded 1c", sans-serif; font-weight: 700; font-style: normal; }
+
+body {
+	background: #000;
+	color: #CCC;
+	font-family: "M PLUS Rounded 1c";
+}
+
+h1, h2, h3, h4, h5, h6 {
+	font-weight: 400;
+	font-family: "Gloock", serif;
+}
+
+h1 {
+	font-size: 4rem;
+}
+
+header, footer, section {
+	padding: 2rem;
+}
+
+#planner {
+	background: #CCC;
+	color: #000;
+}
+
+#artist {
+	background: #B28150;
+	color: #000;
+}
+
+#builder {
+	background: #DDD;
+	color: #000;
+}
+
+ul {
+	list-style: none;
+	padding: 0;
+}
+
+a {
+	color: #CCC;
+	text-decoration: none;
+}
